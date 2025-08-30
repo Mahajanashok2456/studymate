@@ -1,0 +1,42 @@
+[
+  {
+    "id": "goal_7781e27a",
+    "type": "quiz_score",
+    "target_value": 10,
+    "target_date": null,
+    "description": "cc",
+    "created_at": "2025-08-30T00:57:45.660597",
+    "completed": false,
+    "progress": 0.0
+  },
+  {
+    "id": "goal_be96f72a",
+    "type": "quiz_score",
+    "target_value": 10,
+    "target_date": null,
+    "description": "Quiz Score Goal",
+    "created_at": "2025-08-30T01:15:26.602100",
+    "completed": false,
+    "progress": 0.0
+  },
+  {
+    "id": "goal_b6778fab",
+    "type": "study_time",
+    "target_value": 10,
+    "target_date": null,
+    "description": "Study Time Goal",
+    "created_at": "2025-08-30T02:27:22.705115",
+    "completed": false,
+    "progress": 0.0
+  },
+  {
+    "id": "goal_56e43835",
+    "type": "study_time",
+    "target_value": 60,
+    "target_date": null,
+    "description": "Study Time Goal",
+    "created_at": "2025-08-30T12:46:23.655507",
+    "completed": false,
+    "progress": 0.0
+  }
+]

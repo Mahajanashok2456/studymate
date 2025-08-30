@@ -1,0 +1,51 @@
+{
+  "test_id": "test_20250830_122351_9602",
+  "test_name": "Mock Test 1",
+  "subject": "Study Material - Medium",
+  "created_at": "2025-08-30T12:23:51.987743",
+  "duration_minutes": 60,
+  "total_questions": 2,
+  "passing_score": 70,
+  "instructions": "MOCK TEST INSTRUCTIONS\n\n1. Time Limit: 60 minutes\n2. Total Questions: 20\n3. Passing Score: 70%\n\nGENERAL GUIDELINES:\n• Read each question carefully before answering\n• For multiple choice questions, select the best answer\n• For true/false questions, mark T for true or F for false\n• For fill-in-the-blank questions, provide the missing word(s)\n• For short answer questions, write clear and concise responses\n• Manage your time effectively\n• Review your answers if time permits\n\nGOOD LUCK!",
+  "questions": [
+    {
+      "type": "short_answer",
+      "difficulty": "hard",
+      "question": "Analyze and discuss: Introduction to Natural Language Processing 2024 Languages English Hindi Telugu",
+      "sample_answer": "Introduction to Natural Language Processing 2024 Languages English Hindi Telugu",
+      "grading_criteria": [
+        "Shows deep understanding of topic",
+        "Provides comprehensive analysis",
+        "Uses advanced terminology correctly",
+        "Demonstrates critical thinking",
+        "Connects concepts effectively"
+      ],
+      "points": 3,
+      "estimated_time_seconds": 420,
+      "question_number": 1
+    },
+    {
+      "type": "short_answer",
+      "difficulty": "medium",
+      "question": "Explain the significance of: ies AVINYOTSAV Technical coordinator TKR HACK CONQUEST Participated...",
+      "sample_answer": "ies AVINYOTSAV Technical coordinator TKR HACK CONQUEST Participated Tkr college TKR MEERPET Accomplishments Participated in AVINYOTSAV TECH FEST 2024 Projects A machine learning model for detecting ap...",
+      "grading_criteria": [
+        "Demonstrates understanding of concept",
+        "Provides relevant examples or details",
+        "Uses proper terminology and grammar",
+        "Shows logical reasoning"
+      ],
+      "points": 2,
+      "estimated_time_seconds": 300,
+      "question_number": 2
+    }
+  ],
+  "question_types_count": {
+    "short_answer": 2
+  },
+  "difficulty_distribution": {
+    "hard": 1,
+    "medium": 1
+  },
+  "estimated_time_per_question": 30.0
+}
